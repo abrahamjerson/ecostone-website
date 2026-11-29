@@ -1,14 +1,12 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { useEffect, useState } from "react";
-import { ArrowUpRight } from "lucide-react";
 import type { Photo } from "@/lib/projects";
 
-export type HeroSlide = { photo: Photo; title: string; location: string; href: string };
+export type HeroSlide = { photo: Photo; title: string; location: string };
 
-// Full-screen crossfading project photos for the home page hero, each labelled with its project.
+// Full-screen crossfading project photos for the home page hero.
 export default function HeroSlider({ slides, interval = 6000 }: { slides: HeroSlide[]; interval?: number }) {
   const [active, setActive] = useState(0);
 
@@ -17,8 +15,6 @@ export default function HeroSlider({ slides, interval = 6000 }: { slides: HeroSl
     const t = setInterval(() => setActive((a) => (a + 1) % slides.length), interval);
     return () => clearInterval(t);
   }, [slides.length, interval, active]); // `active` restarts the timer after a manual pick
-
-  const current = slides[active];
 
   return (
     <>
@@ -42,21 +38,9 @@ export default function HeroSlider({ slides, interval = 6000 }: { slides: HeroSl
         ))}
       </div>
 
-      {/* Project label + slide picker, bottom-right on larger screens */}
+      {/* Slide picker dots, bottom-right on larger screens */}
       <div className="absolute bottom-24 right-0 z-20 hidden w-full lg:block">
         <div className="container-x flex flex-col items-end gap-4">
-          <Link
-            href={current.href}
-            className="group flex items-center gap-3 rounded-full bg-white/10 py-2 pl-5 pr-2 text-sm text-white backdrop-blur-md transition-colors hover:bg-white/20"
-          >
-            <span>
-              <span className="font-semibold">{current.title}</span>
-              <span className="text-white/70"> · {current.location}</span>
-            </span>
-            <span className="grid size-8 place-items-center rounded-full bg-white text-ink transition-transform group-hover:rotate-45">
-              <ArrowUpRight className="size-4" aria-hidden />
-            </span>
-          </Link>
           <div className="flex gap-2">
             {slides.map((s, i) => (
               <button

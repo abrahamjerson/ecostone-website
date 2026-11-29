@@ -100,7 +100,7 @@ export const services: Service[] = [
       "Insurance claim support after disasters",
     ],
     icon: "clipboard",
-    photo: "Completed/renovation_coimbatore",
+    photo: "Completed/office_panambilly_nagar",
   },
 ];
 

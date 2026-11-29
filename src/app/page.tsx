@@ -27,7 +27,7 @@ const heroProjects = [
 const heroSlides: HeroSlide[] = heroProjects.map((slug) => {
   const p = getProject(slug);
   if (!p?.folder) throw new Error(`Hero project "${slug}" has no photos`);
-  return { photo: mainPhoto(p.folder).hero, title: p.title, location: p.location, href: `/projects/${slug}/` };
+  return { photo: mainPhoto(p.folder).hero, title: p.title, location: p.location };
 });
 
 const strengths = [

@@ -258,7 +258,7 @@ export const projects: Project[] = [
     title: "Restroom Block & Factory Works",
     location: "Coimbatore, Tamil Nadu",
     category: "Industrial",
-    folder: "Completed/renovation_coimbatore",
+    folder: null, // photos in Photos_by_Project/Completed/renovation_coimbatore are not shown
     area: "6,000 sq ft",
     client: "A V Thomas & Co Ltd (Consumer Products Division)",
     timeline: "Dec 2024 – Jun 2025",
