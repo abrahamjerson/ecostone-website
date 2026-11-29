@@ -8,7 +8,7 @@ import ServiceIcon from "@/components/ServiceIcon";
 import CTABand from "@/components/CTABand";
 import { clients, site, stats } from "@/data/site";
 import { services } from "@/data/services";
-import { getFeaturedProjects, getProject, mainPhoto } from "@/lib/projects";
+import { getFeaturedProjects, getProject, mainPhoto, pickPhoto } from "@/lib/projects";
 import { toCard } from "@/lib/cards";
 
 export const metadata = {
@@ -58,15 +58,16 @@ const strengths = [
   },
   {
     icon: MapPinned,
-    title: "Beyond state lines",
-    text: "Sites across Kerala and Tamil Nadu, from Varkala to Coimbatore and Coonoor, run from our base in Kakkanad.",
+    title: "Kerala & Tamil Nadu",
+    text: "Sites from Varkala to Coimbatore and Coonoor, managed from our base in Kakkanad.",
   },
 ];
 
 export default function HomePage() {
   const featured = getFeaturedProjects().map(toCard);
-  const aboutMain = mainPhoto("Completed/commercial_cherthala");
-  const aboutSmall = mainPhoto("Completed/residential_thodupuzha");
+  // Hand-picked gallery photos for the About section.
+  const aboutMain = pickPhoto("Completed/sensory_park_thrissur", 3);
+  const aboutSmall = pickPhoto("Completed/residential_allapra", 1);
 
   return (
     <>
@@ -121,7 +122,7 @@ export default function HomePage() {
             <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
               <Image
                 src={aboutMain.full.src}
-                alt="Commercial and residential building, Cherthala"
+                alt="Sensory park school building, Thrissur"
                 fill
                 sizes="(min-width: 1024px) 560px, 100vw"
                 className="object-cover"
@@ -129,7 +130,7 @@ export default function HomePage() {
             </div>
             <div className="absolute bottom-0 right-0 w-1/2 overflow-hidden rounded-2xl border-[6px] border-white shadow-xl">
               <div className="relative aspect-[4/3]">
-                <Image src={aboutSmall.thumb.src} alt="Residential building, Thodupuzha" fill sizes="300px" className="object-cover" />
+                <Image src={aboutSmall.thumb.src} alt="Timber interior of a home in Allapra" fill sizes="300px" className="object-cover" />
               </div>
             </div>
           </div>

@@ -40,4 +40,11 @@ export function mainPhoto(folder: string): Required<ProjectImage> {
   return { ...cover, hero: cover.hero ?? cover.full };
 }
 
+// A specific (non-main) photo by position, for the few hand-picked spots that use one (home About section).
+export function pickPhoto(folder: string, index: number): ProjectImage {
+  const all = images[folder]?.groups.flatMap((g) => g.images) ?? [];
+  if (!all[index]) throw new Error(`No photo ${index} in ${folder}. Run "npm run images".`);
+  return all[index];
+}
+
 export const clientLabel = (p: Project) => (p.privateClient ? "Private client" : p.client);
