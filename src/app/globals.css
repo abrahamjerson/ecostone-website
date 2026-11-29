@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+/* Brand tokens (from the Ecostone logo). Use as bg-brand, text-ink, border-line, etc. */
+@theme {
+  --color-brand: #2e55b5;
+  --color-brand-dark: #1f3f8f;
+  --color-brand-light: #e8eefb;
+  --color-ink: #0f1626;
+  --color-ink-soft: #1b2436;
+  --color-slate: #4a5568;
+  --color-mist: #f4f6fa;
+  --color-line: #e2e8f0;
+  --color-success: #15803d;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-montserrat), var(--font-inter), ui-sans-serif, sans-serif;
+
+  --animate-hero-zoom: hero-zoom 9s ease-out forwards;
+  @keyframes hero-zoom {
+    from { transform: scale(1.08); }
+    to { transform: scale(1); }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-white font-sans text-slate antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display text-ink;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    @apply bg-brand text-white;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand;
+  }
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-colors duration-200;
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-[1240px] px-5 sm:px-8;
+  }
+  .section {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-brand;
+  }
+  .eyebrow::before {
+    content: "";
+    @apply h-px w-8 bg-current;
+  }
+  .btn-primary {
+    @apply btn bg-brand text-white hover:bg-brand-dark;
+  }
+  .btn-light {
+    @apply btn bg-white text-ink hover:bg-brand-light;
+  }
+  .btn-outline {
+    @apply btn border border-ink/15 text-ink hover:border-brand hover:text-brand;
+  }
+  .btn-ghost-light {
+    @apply btn border border-white/40 text-white hover:bg-white hover:text-ink;
+  }
+}
+
+/* Scroll-reveal (see components/Reveal.tsx). Content stays visible if JavaScript is off. */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.js [data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js [data-reveal] { opacity: 1; transform: none; transition: none; }
+  .animate-hero-zoom { animation: none; }
+}

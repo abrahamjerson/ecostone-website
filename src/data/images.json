@@ -1,0 +1,1474 @@
+{
+  "Ongoing/apartment_keezhillam": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/apartment-keezhillam/main-thumb.webp",
+        "width": 720,
+        "height": 333
+      },
+      "full": {
+        "src": "/images/projects/apartment-keezhillam/main-full.webp",
+        "width": 1800,
+        "height": 832
+      },
+      "hero": {
+        "src": "/images/projects/apartment-keezhillam/main-hero.webp",
+        "width": 2200,
+        "height": 1016
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/apartment-keezhillam/main-thumb.webp",
+              "width": 720,
+              "height": 333
+            },
+            "full": {
+              "src": "/images/projects/apartment-keezhillam/main-full.webp",
+              "width": 1800,
+              "height": 832
+            },
+            "hero": {
+              "src": "/images/projects/apartment-keezhillam/main-hero.webp",
+              "width": 2200,
+              "height": 1016
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/apartment-keezhillam/1-thumb.webp",
+              "width": 720,
+              "height": 333
+            },
+            "full": {
+              "src": "/images/projects/apartment-keezhillam/1-full.webp",
+              "width": 1800,
+              "height": 832
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/apartment-keezhillam/2-thumb.webp",
+              "width": 720,
+              "height": 333
+            },
+            "full": {
+              "src": "/images/projects/apartment-keezhillam/2-full.webp",
+              "width": 1800,
+              "height": 832
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/apartment-keezhillam/3-thumb.webp",
+              "width": 720,
+              "height": 333
+            },
+            "full": {
+              "src": "/images/projects/apartment-keezhillam/3-full.webp",
+              "width": 1800,
+              "height": 832
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/apartment-keezhillam/4-thumb.webp",
+              "width": 720,
+              "height": 333
+            },
+            "full": {
+              "src": "/images/projects/apartment-keezhillam/4-full.webp",
+              "width": 1800,
+              "height": 832
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/apartment-keezhillam/5-thumb.webp",
+              "width": 720,
+              "height": 333
+            },
+            "full": {
+              "src": "/images/projects/apartment-keezhillam/5-full.webp",
+              "width": 1800,
+              "height": 832
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/apartment-keezhillam/6-thumb.webp",
+              "width": 720,
+              "height": 333
+            },
+            "full": {
+              "src": "/images/projects/apartment-keezhillam/6-full.webp",
+              "width": 1800,
+              "height": 832
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/apartment-keezhillam/7-thumb.webp",
+              "width": 720,
+              "height": 333
+            },
+            "full": {
+              "src": "/images/projects/apartment-keezhillam/7-full.webp",
+              "width": 1800,
+              "height": 832
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Ongoing/cafe_kakkanad": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/cafe-kakkanad/main-thumb.webp",
+        "width": 720,
+        "height": 468
+      },
+      "full": {
+        "src": "/images/projects/cafe-kakkanad/main-full.webp",
+        "width": 1021,
+        "height": 664
+      },
+      "hero": {
+        "src": "/images/projects/cafe-kakkanad/main-hero.webp",
+        "width": 1021,
+        "height": 664
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/cafe-kakkanad/main-thumb.webp",
+              "width": 720,
+              "height": 468
+            },
+            "full": {
+              "src": "/images/projects/cafe-kakkanad/main-full.webp",
+              "width": 1021,
+              "height": 664
+            },
+            "hero": {
+              "src": "/images/projects/cafe-kakkanad/main-hero.webp",
+              "width": 1021,
+              "height": 664
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/cafe-kakkanad/1-thumb.webp",
+              "width": 720,
+              "height": 480
+            },
+            "full": {
+              "src": "/images/projects/cafe-kakkanad/1-full.webp",
+              "width": 1280,
+              "height": 853
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/cafe-kakkanad/2-thumb.webp",
+              "width": 720,
+              "height": 480
+            },
+            "full": {
+              "src": "/images/projects/cafe-kakkanad/2-full.webp",
+              "width": 1280,
+              "height": 853
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/cafe-kakkanad/3-thumb.webp",
+              "width": 720,
+              "height": 1558
+            },
+            "full": {
+              "src": "/images/projects/cafe-kakkanad/3-full.webp",
+              "width": 1800,
+              "height": 3896
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Ongoing/commercial_njarackal": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/commercial-njarackal/main-thumb.webp",
+        "width": 720,
+        "height": 405
+      },
+      "full": {
+        "src": "/images/projects/commercial-njarackal/main-full.webp",
+        "width": 1800,
+        "height": 1012
+      },
+      "hero": {
+        "src": "/images/projects/commercial-njarackal/main-hero.webp",
+        "width": 2200,
+        "height": 1238
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/commercial-njarackal/main-thumb.webp",
+              "width": 720,
+              "height": 405
+            },
+            "full": {
+              "src": "/images/projects/commercial-njarackal/main-full.webp",
+              "width": 1800,
+              "height": 1012
+            },
+            "hero": {
+              "src": "/images/projects/commercial-njarackal/main-hero.webp",
+              "width": 2200,
+              "height": 1238
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Ongoing/gym_chalakudy": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/gym-chalakudy/main-thumb.webp",
+        "width": 720,
+        "height": 496
+      },
+      "full": {
+        "src": "/images/projects/gym-chalakudy/main-full.webp",
+        "width": 1510,
+        "height": 1041
+      },
+      "hero": {
+        "src": "/images/projects/gym-chalakudy/main-hero.webp",
+        "width": 1510,
+        "height": 1041
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/gym-chalakudy/main-thumb.webp",
+              "width": 720,
+              "height": 496
+            },
+            "full": {
+              "src": "/images/projects/gym-chalakudy/main-full.webp",
+              "width": 1510,
+              "height": 1041
+            },
+            "hero": {
+              "src": "/images/projects/gym-chalakudy/main-hero.webp",
+              "width": 1510,
+              "height": 1041
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/gym-chalakudy/1-thumb.webp",
+              "width": 720,
+              "height": 405
+            },
+            "full": {
+              "src": "/images/projects/gym-chalakudy/1-full.webp",
+              "width": 1600,
+              "height": 900
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/gym-chalakudy/2-thumb.webp",
+              "width": 720,
+              "height": 405
+            },
+            "full": {
+              "src": "/images/projects/gym-chalakudy/2-full.webp",
+              "width": 1600,
+              "height": 900
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Ongoing/hostel_kakkanad": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/hostel-kakkanad/main-thumb.webp",
+        "width": 720,
+        "height": 824
+      },
+      "full": {
+        "src": "/images/projects/hostel-kakkanad/main-full.webp",
+        "width": 1119,
+        "height": 1280
+      },
+      "hero": {
+        "src": "/images/projects/hostel-kakkanad/main-hero.webp",
+        "width": 1119,
+        "height": 1280
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/hostel-kakkanad/main-thumb.webp",
+              "width": 720,
+              "height": 824
+            },
+            "full": {
+              "src": "/images/projects/hostel-kakkanad/main-full.webp",
+              "width": 1119,
+              "height": 1280
+            },
+            "hero": {
+              "src": "/images/projects/hostel-kakkanad/main-hero.webp",
+              "width": 1119,
+              "height": 1280
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Ongoing/renovation_manalaroo": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/renovation-manalaroo/main-thumb.webp",
+        "width": 720,
+        "height": 324
+      },
+      "full": {
+        "src": "/images/projects/renovation-manalaroo/main-full.webp",
+        "width": 1156,
+        "height": 521
+      },
+      "hero": {
+        "src": "/images/projects/renovation-manalaroo/main-hero.webp",
+        "width": 1156,
+        "height": 521
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/renovation-manalaroo/main-thumb.webp",
+              "width": 720,
+              "height": 324
+            },
+            "full": {
+              "src": "/images/projects/renovation-manalaroo/main-full.webp",
+              "width": 1156,
+              "height": 521
+            },
+            "hero": {
+              "src": "/images/projects/renovation-manalaroo/main-hero.webp",
+              "width": 1156,
+              "height": 521
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/renovation-manalaroo/1-thumb.webp",
+              "width": 478,
+              "height": 850
+            },
+            "full": {
+              "src": "/images/projects/renovation-manalaroo/1-full.webp",
+              "width": 478,
+              "height": 850
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/renovation-manalaroo/2-thumb.webp",
+              "width": 720,
+              "height": 720
+            },
+            "full": {
+              "src": "/images/projects/renovation-manalaroo/2-full.webp",
+              "width": 1528,
+              "height": 1528
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Ongoing/residential_pathadipalam": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/residential-pathadipalam/main-thumb.webp",
+        "width": 720,
+        "height": 480
+      },
+      "full": {
+        "src": "/images/projects/residential-pathadipalam/main-full.webp",
+        "width": 1536,
+        "height": 1024
+      },
+      "hero": {
+        "src": "/images/projects/residential-pathadipalam/main-hero.webp",
+        "width": 1536,
+        "height": 1024
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/residential-pathadipalam/main-thumb.webp",
+              "width": 720,
+              "height": 480
+            },
+            "full": {
+              "src": "/images/projects/residential-pathadipalam/main-full.webp",
+              "width": 1536,
+              "height": 1024
+            },
+            "hero": {
+              "src": "/images/projects/residential-pathadipalam/main-hero.webp",
+              "width": 1536,
+              "height": 1024
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/residential-pathadipalam/1-thumb.webp",
+              "width": 720,
+              "height": 480
+            },
+            "full": {
+              "src": "/images/projects/residential-pathadipalam/1-full.webp",
+              "width": 1536,
+              "height": 1024
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Ongoing/residential_vengola": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/residential-vengola/main-thumb.webp",
+        "width": 720,
+        "height": 509
+      },
+      "full": {
+        "src": "/images/projects/residential-vengola/main-full.webp",
+        "width": 1190,
+        "height": 841
+      },
+      "hero": {
+        "src": "/images/projects/residential-vengola/main-hero.webp",
+        "width": 1190,
+        "height": 841
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/residential-vengola/main-thumb.webp",
+              "width": 720,
+              "height": 509
+            },
+            "full": {
+              "src": "/images/projects/residential-vengola/main-full.webp",
+              "width": 1190,
+              "height": 841
+            },
+            "hero": {
+              "src": "/images/projects/residential-vengola/main-hero.webp",
+              "width": 1190,
+              "height": 841
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/residential-vengola/1-thumb.webp",
+              "width": 720,
+              "height": 509
+            },
+            "full": {
+              "src": "/images/projects/residential-vengola/1-full.webp",
+              "width": 1190,
+              "height": 841
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Ongoing/resort_varkala": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/resort-varkala/main-thumb.webp",
+        "width": 720,
+        "height": 398
+      },
+      "full": {
+        "src": "/images/projects/resort-varkala/main-full.webp",
+        "width": 1535,
+        "height": 849
+      },
+      "hero": {
+        "src": "/images/projects/resort-varkala/main-hero.webp",
+        "width": 1535,
+        "height": 849
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/resort-varkala/main-thumb.webp",
+              "width": 720,
+              "height": 398
+            },
+            "full": {
+              "src": "/images/projects/resort-varkala/main-full.webp",
+              "width": 1535,
+              "height": 849
+            },
+            "hero": {
+              "src": "/images/projects/resort-varkala/main-hero.webp",
+              "width": 1535,
+              "height": 849
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/resort-varkala/1-thumb.webp",
+              "width": 720,
+              "height": 534
+            },
+            "full": {
+              "src": "/images/projects/resort-varkala/1-full.webp",
+              "width": 1448,
+              "height": 1073
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Completed/commercial_angamaly": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/commercial-angamaly/main-thumb.webp",
+        "width": 720,
+        "height": 324
+      },
+      "full": {
+        "src": "/images/projects/commercial-angamaly/main-full.webp",
+        "width": 1156,
+        "height": 521
+      },
+      "hero": {
+        "src": "/images/projects/commercial-angamaly/main-hero.webp",
+        "width": 1156,
+        "height": 521
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/commercial-angamaly/main-thumb.webp",
+              "width": 720,
+              "height": 324
+            },
+            "full": {
+              "src": "/images/projects/commercial-angamaly/main-full.webp",
+              "width": 1156,
+              "height": 521
+            },
+            "hero": {
+              "src": "/images/projects/commercial-angamaly/main-hero.webp",
+              "width": 1156,
+              "height": 521
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/commercial-angamaly/1-thumb.webp",
+              "width": 720,
+              "height": 324
+            },
+            "full": {
+              "src": "/images/projects/commercial-angamaly/1-full.webp",
+              "width": 1156,
+              "height": 521
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Completed/commercial_cherthala": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/commercial-cherthala/main-thumb.webp",
+        "width": 720,
+        "height": 332
+      },
+      "full": {
+        "src": "/images/projects/commercial-cherthala/main-full.webp",
+        "width": 1280,
+        "height": 591
+      },
+      "hero": {
+        "src": "/images/projects/commercial-cherthala/main-hero.webp",
+        "width": 1280,
+        "height": 591
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/commercial-cherthala/main-thumb.webp",
+              "width": 720,
+              "height": 332
+            },
+            "full": {
+              "src": "/images/projects/commercial-cherthala/main-full.webp",
+              "width": 1280,
+              "height": 591
+            },
+            "hero": {
+              "src": "/images/projects/commercial-cherthala/main-hero.webp",
+              "width": 1280,
+              "height": 591
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/commercial-cherthala/1-thumb.webp",
+              "width": 720,
+              "height": 332
+            },
+            "full": {
+              "src": "/images/projects/commercial-cherthala/1-full.webp",
+              "width": 1280,
+              "height": 591
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Completed/office_panambilly_nagar": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/office-panambilly-nagar/main-thumb.webp",
+        "width": 720,
+        "height": 540
+      },
+      "full": {
+        "src": "/images/projects/office-panambilly-nagar/main-full.webp",
+        "width": 1360,
+        "height": 1020
+      },
+      "hero": {
+        "src": "/images/projects/office-panambilly-nagar/main-hero.webp",
+        "width": 1360,
+        "height": 1020
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/office-panambilly-nagar/main-thumb.webp",
+              "width": 720,
+              "height": 540
+            },
+            "full": {
+              "src": "/images/projects/office-panambilly-nagar/main-full.webp",
+              "width": 1360,
+              "height": 1020
+            },
+            "hero": {
+              "src": "/images/projects/office-panambilly-nagar/main-hero.webp",
+              "width": 1360,
+              "height": 1020
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/office-panambilly-nagar/1-thumb.webp",
+              "width": 574,
+              "height": 1020
+            },
+            "full": {
+              "src": "/images/projects/office-panambilly-nagar/1-full.webp",
+              "width": 574,
+              "height": 1020
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/office-panambilly-nagar/2-thumb.webp",
+              "width": 720,
+              "height": 323
+            },
+            "full": {
+              "src": "/images/projects/office-panambilly-nagar/2-full.webp",
+              "width": 1280,
+              "height": 575
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/office-panambilly-nagar/3-thumb.webp",
+              "width": 720,
+              "height": 405
+            },
+            "full": {
+              "src": "/images/projects/office-panambilly-nagar/3-full.webp",
+              "width": 1600,
+              "height": 901
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/office-panambilly-nagar/4-thumb.webp",
+              "width": 720,
+              "height": 405
+            },
+            "full": {
+              "src": "/images/projects/office-panambilly-nagar/4-full.webp",
+              "width": 1600,
+              "height": 901
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/office-panambilly-nagar/5-thumb.webp",
+              "width": 720,
+              "height": 1279
+            },
+            "full": {
+              "src": "/images/projects/office-panambilly-nagar/5-full.webp",
+              "width": 901,
+              "height": 1600
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/office-panambilly-nagar/6-thumb.webp",
+              "width": 720,
+              "height": 1279
+            },
+            "full": {
+              "src": "/images/projects/office-panambilly-nagar/6-full.webp",
+              "width": 901,
+              "height": 1600
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Completed/renovation_coimbatore": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/renovation-coimbatore/main-thumb.webp",
+        "width": 720,
+        "height": 960
+      },
+      "full": {
+        "src": "/images/projects/renovation-coimbatore/main-full.webp",
+        "width": 1800,
+        "height": 2400
+      },
+      "hero": {
+        "src": "/images/projects/renovation-coimbatore/main-hero.webp",
+        "width": 2200,
+        "height": 2933
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/renovation-coimbatore/main-thumb.webp",
+              "width": 720,
+              "height": 960
+            },
+            "full": {
+              "src": "/images/projects/renovation-coimbatore/main-full.webp",
+              "width": 1800,
+              "height": 2400
+            },
+            "hero": {
+              "src": "/images/projects/renovation-coimbatore/main-hero.webp",
+              "width": 2200,
+              "height": 2933
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/renovation-coimbatore/1-thumb.webp",
+              "width": 720,
+              "height": 960
+            },
+            "full": {
+              "src": "/images/projects/renovation-coimbatore/1-full.webp",
+              "width": 1800,
+              "height": 2400
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Completed/residential_allapra": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/residential-allapra/main-thumb.webp",
+        "width": 720,
+        "height": 479
+      },
+      "full": {
+        "src": "/images/projects/residential-allapra/main-full.webp",
+        "width": 1280,
+        "height": 851
+      },
+      "hero": {
+        "src": "/images/projects/residential-allapra/main-hero.webp",
+        "width": 1280,
+        "height": 851
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/residential-allapra/main-thumb.webp",
+              "width": 720,
+              "height": 479
+            },
+            "full": {
+              "src": "/images/projects/residential-allapra/main-full.webp",
+              "width": 1280,
+              "height": 851
+            },
+            "hero": {
+              "src": "/images/projects/residential-allapra/main-hero.webp",
+              "width": 1280,
+              "height": 851
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/residential-allapra/1-thumb.webp",
+              "width": 720,
+              "height": 479
+            },
+            "full": {
+              "src": "/images/projects/residential-allapra/1-full.webp",
+              "width": 1280,
+              "height": 851
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/residential-allapra/2-thumb.webp",
+              "width": 720,
+              "height": 479
+            },
+            "full": {
+              "src": "/images/projects/residential-allapra/2-full.webp",
+              "width": 1280,
+              "height": 851
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Completed/residential_kothamangalam_abin": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/residential-kothamangalam-abin/main-thumb.webp",
+        "width": 720,
+        "height": 540
+      },
+      "full": {
+        "src": "/images/projects/residential-kothamangalam-abin/main-full.webp",
+        "width": 1600,
+        "height": 1200
+      },
+      "hero": {
+        "src": "/images/projects/residential-kothamangalam-abin/main-hero.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/residential-kothamangalam-abin/main-thumb.webp",
+              "width": 720,
+              "height": 540
+            },
+            "full": {
+              "src": "/images/projects/residential-kothamangalam-abin/main-full.webp",
+              "width": 1600,
+              "height": 1200
+            },
+            "hero": {
+              "src": "/images/projects/residential-kothamangalam-abin/main-hero.webp",
+              "width": 1600,
+              "height": 1200
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Completed/residential_kothamangalam_basil": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/residential-kothamangalam-basil/main-thumb.webp",
+        "width": 720,
+        "height": 333
+      },
+      "full": {
+        "src": "/images/projects/residential-kothamangalam-basil/main-full.webp",
+        "width": 1800,
+        "height": 832
+      },
+      "hero": {
+        "src": "/images/projects/residential-kothamangalam-basil/main-hero.webp",
+        "width": 2200,
+        "height": 1016
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/residential-kothamangalam-basil/main-thumb.webp",
+              "width": 720,
+              "height": 333
+            },
+            "full": {
+              "src": "/images/projects/residential-kothamangalam-basil/main-full.webp",
+              "width": 1800,
+              "height": 832
+            },
+            "hero": {
+              "src": "/images/projects/residential-kothamangalam-basil/main-hero.webp",
+              "width": 2200,
+              "height": 1016
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/residential-kothamangalam-basil/1-thumb.webp",
+              "width": 720,
+              "height": 971
+            },
+            "full": {
+              "src": "/images/projects/residential-kothamangalam-basil/1-full.webp",
+              "width": 1080,
+              "height": 1456
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Completed/residential_muthalakodam": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/residential-muthalakodam/main-thumb.webp",
+        "width": 720,
+        "height": 405
+      },
+      "full": {
+        "src": "/images/projects/residential-muthalakodam/main-full.webp",
+        "width": 1800,
+        "height": 1013
+      },
+      "hero": {
+        "src": "/images/projects/residential-muthalakodam/main-hero.webp",
+        "width": 2200,
+        "height": 1238
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/residential-muthalakodam/main-thumb.webp",
+              "width": 720,
+              "height": 405
+            },
+            "full": {
+              "src": "/images/projects/residential-muthalakodam/main-full.webp",
+              "width": 1800,
+              "height": 1013
+            },
+            "hero": {
+              "src": "/images/projects/residential-muthalakodam/main-hero.webp",
+              "width": 2200,
+              "height": 1238
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/residential-muthalakodam/1-thumb.webp",
+              "width": 720,
+              "height": 411
+            },
+            "full": {
+              "src": "/images/projects/residential-muthalakodam/1-full.webp",
+              "width": 878,
+              "height": 501
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/residential-muthalakodam/2-thumb.webp",
+              "width": 720,
+              "height": 405
+            },
+            "full": {
+              "src": "/images/projects/residential-muthalakodam/2-full.webp",
+              "width": 1800,
+              "height": 1013
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Completed/residential_thodupuzha": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/residential-thodupuzha/main-thumb.webp",
+        "width": 720,
+        "height": 540
+      },
+      "full": {
+        "src": "/images/projects/residential-thodupuzha/main-full.webp",
+        "width": 1040,
+        "height": 780
+      },
+      "hero": {
+        "src": "/images/projects/residential-thodupuzha/main-hero.webp",
+        "width": 1040,
+        "height": 780
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/residential-thodupuzha/main-thumb.webp",
+              "width": 720,
+              "height": 540
+            },
+            "full": {
+              "src": "/images/projects/residential-thodupuzha/main-full.webp",
+              "width": 1040,
+              "height": 780
+            },
+            "hero": {
+              "src": "/images/projects/residential-thodupuzha/main-hero.webp",
+              "width": 1040,
+              "height": 780
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/residential-thodupuzha/1-thumb.webp",
+              "width": 720,
+              "height": 405
+            },
+            "full": {
+              "src": "/images/projects/residential-thodupuzha/1-full.webp",
+              "width": 1800,
+              "height": 1013
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/residential-thodupuzha/2-thumb.webp",
+              "width": 720,
+              "height": 960
+            },
+            "full": {
+              "src": "/images/projects/residential-thodupuzha/2-full.webp",
+              "width": 960,
+              "height": 1280
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Completed/school_kakkanad": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/school-kakkanad/main-thumb.webp",
+        "width": 720,
+        "height": 332
+      },
+      "full": {
+        "src": "/images/projects/school-kakkanad/main-full.webp",
+        "width": 1280,
+        "height": 591
+      },
+      "hero": {
+        "src": "/images/projects/school-kakkanad/main-hero.webp",
+        "width": 1280,
+        "height": 591
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/school-kakkanad/main-thumb.webp",
+              "width": 720,
+              "height": 332
+            },
+            "full": {
+              "src": "/images/projects/school-kakkanad/main-full.webp",
+              "width": 1280,
+              "height": 591
+            },
+            "hero": {
+              "src": "/images/projects/school-kakkanad/main-hero.webp",
+              "width": 1280,
+              "height": 591
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/school-kakkanad/1-thumb.webp",
+              "width": 720,
+              "height": 540
+            },
+            "full": {
+              "src": "/images/projects/school-kakkanad/1-full.webp",
+              "width": 1032,
+              "height": 774
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/school-kakkanad/3-thumb.webp",
+              "width": 720,
+              "height": 405
+            },
+            "full": {
+              "src": "/images/projects/school-kakkanad/3-full.webp",
+              "width": 1032,
+              "height": 581
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/school-kakkanad/4-thumb.webp",
+              "width": 591,
+              "height": 1280
+            },
+            "full": {
+              "src": "/images/projects/school-kakkanad/4-full.webp",
+              "width": 591,
+              "height": 1280
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/school-kakkanad/5-thumb.webp",
+              "width": 720,
+              "height": 405
+            },
+            "full": {
+              "src": "/images/projects/school-kakkanad/5-full.webp",
+              "width": 1032,
+              "height": 581
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/school-kakkanad/6-thumb.webp",
+              "width": 720,
+              "height": 324
+            },
+            "full": {
+              "src": "/images/projects/school-kakkanad/6-full.webp",
+              "width": 1156,
+              "height": 521
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/school-kakkanad/7-thumb.webp",
+              "width": 591,
+              "height": 1280
+            },
+            "full": {
+              "src": "/images/projects/school-kakkanad/7-full.webp",
+              "width": 591,
+              "height": 1280
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/school-kakkanad/20210418-171804-thumb.webp",
+              "width": 720,
+              "height": 405
+            },
+            "full": {
+              "src": "/images/projects/school-kakkanad/20210418-171804-full.webp",
+              "width": 1800,
+              "height": 1013
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/school-kakkanad/20210418-172056-thumb.webp",
+              "width": 720,
+              "height": 405
+            },
+            "full": {
+              "src": "/images/projects/school-kakkanad/20210418-172056-full.webp",
+              "width": 1800,
+              "height": 1013
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Completed/sensory_park_thrissur": {
+    "cover": {
+      "thumb": {
+        "src": "/images/projects/sensory-park-thrissur/main-thumb.webp",
+        "width": 720,
+        "height": 540
+      },
+      "full": {
+        "src": "/images/projects/sensory-park-thrissur/main-full.webp",
+        "width": 1800,
+        "height": 1350
+      },
+      "hero": {
+        "src": "/images/projects/sensory-park-thrissur/main-hero.webp",
+        "width": 2200,
+        "height": 1650
+      }
+    },
+    "groups": [
+      {
+        "label": null,
+        "images": [
+          {
+            "thumb": {
+              "src": "/images/projects/sensory-park-thrissur/main-thumb.webp",
+              "width": 720,
+              "height": 540
+            },
+            "full": {
+              "src": "/images/projects/sensory-park-thrissur/main-full.webp",
+              "width": 1800,
+              "height": 1350
+            },
+            "hero": {
+              "src": "/images/projects/sensory-park-thrissur/main-hero.webp",
+              "width": 2200,
+              "height": 1650
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/sensory-park-thrissur/1-thumb.webp",
+              "width": 720,
+              "height": 960
+            },
+            "full": {
+              "src": "/images/projects/sensory-park-thrissur/1-full.webp",
+              "width": 1800,
+              "height": 2400
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/sensory-park-thrissur/2-thumb.webp",
+              "width": 720,
+              "height": 540
+            },
+            "full": {
+              "src": "/images/projects/sensory-park-thrissur/2-full.webp",
+              "width": 1800,
+              "height": 1350
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/sensory-park-thrissur/3-thumb.webp",
+              "width": 720,
+              "height": 960
+            },
+            "full": {
+              "src": "/images/projects/sensory-park-thrissur/3-full.webp",
+              "width": 1800,
+              "height": 2400
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/sensory-park-thrissur/4-thumb.webp",
+              "width": 720,
+              "height": 540
+            },
+            "full": {
+              "src": "/images/projects/sensory-park-thrissur/4-full.webp",
+              "width": 1800,
+              "height": 1350
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/sensory-park-thrissur/5-thumb.webp",
+              "width": 720,
+              "height": 960
+            },
+            "full": {
+              "src": "/images/projects/sensory-park-thrissur/5-full.webp",
+              "width": 1800,
+              "height": 2400
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/sensory-park-thrissur/7-thumb.webp",
+              "width": 720,
+              "height": 540
+            },
+            "full": {
+              "src": "/images/projects/sensory-park-thrissur/7-full.webp",
+              "width": 1800,
+              "height": 1350
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/sensory-park-thrissur/8-thumb.webp",
+              "width": 720,
+              "height": 960
+            },
+            "full": {
+              "src": "/images/projects/sensory-park-thrissur/8-full.webp",
+              "width": 1800,
+              "height": 2400
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/sensory-park-thrissur/9-thumb.webp",
+              "width": 720,
+              "height": 960
+            },
+            "full": {
+              "src": "/images/projects/sensory-park-thrissur/9-full.webp",
+              "width": 1800,
+              "height": 2400
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/sensory-park-thrissur/10-thumb.webp",
+              "width": 720,
+              "height": 960
+            },
+            "full": {
+              "src": "/images/projects/sensory-park-thrissur/10-full.webp",
+              "width": 1800,
+              "height": 2400
+            }
+          },
+          {
+            "thumb": {
+              "src": "/images/projects/sensory-park-thrissur/12-thumb.webp",
+              "width": 720,
+              "height": 405
+            },
+            "full": {
+              "src": "/images/projects/sensory-park-thrissur/12-full.webp",
+              "width": 1024,
+              "height": 576
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
