@@ -1,60 +1,54 @@
-# ECOSTONE ENGINEERS & MODELERS — Website
+# ECOSTONE ENGINEERS & MODELERS Website
 
-Company website for ECOSTONE ENGINEERS & MODELERS, Kakkanad, Kochi.
+Company website for ECOSTONE ENGINEERS & MODELERS, Kochi.
 
-Live: https://ecostoneengineers.com
+https://ecostoneengineers.com
 
-## Stack
+## Tech stack
 
-- Next.js 16 (static export) + TypeScript
-- Tailwind CSS v4
-- sharp for image optimisation
-- Web3Forms for the contact form
-- Hosted on Cloudflare Workers (static assets)
+- [Next.js 16](https://nextjs.org) (static export), TypeScript
+- [Tailwind CSS v4](https://tailwindcss.com)
+- [sharp](https://sharp.pixelplumbing.com) for image optimisation
+- [Web3Forms](https://web3forms.com) for the contact form
+- [Cloudflare Workers](https://developers.cloudflare.com/workers/static-assets/) for hosting
 
 ## Getting started
+
+Requires Node.js 20+.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open http://localhost:3000.
+The site runs at http://localhost:3000.
 
 ## Scripts
 
 | Command | Description |
 |---|---|
-| `npm run dev` | Start dev server |
-| `npm run build` | Build static site to `out/` |
+| `npm run dev` | Start the dev server |
+| `npm run build` | Build the static site to `out/` |
 | `npm run lint` | Run ESLint |
-| `npm run images` | Optimise photos from `../Photos_by_Project` into `public/images/projects` |
+| `npm run images` | Optimise project photos into `public/images/projects/` |
 | `npm run logos` | Generate logos and favicons |
 
-## Structure
+## Project structure
 
 ```text
 src/
-  app/          pages
-  components/   UI components
-  data/         site content (projects, services, careers, contact details)
-  lib/          helpers
-scripts/        image and logo scripts
+├── app/          # Routes
+├── components/   # UI components
+├── data/         # Site content: projects, services, careers, contact details
+└── lib/          # Helpers
+scripts/          # Image and logo build scripts
 ```
 
-Content is edited in `src/data/`. Each project folder in `../Photos_by_Project` should have a `main.jpg`, used as the cover photo.
+Site content is edited in `src/data/`. Project photos are read from `../Photos_by_Project/{Ongoing,Completed}/<project>/`, with `main.jpg` as the cover. Run `npm run images` after adding photos.
 
 ## Deployment
 
-```mermaid
-flowchart LR
-    A[git push] --> B[GitHub]
-    B --> C[Cloudflare build<br/>npm run build]
-    C --> D[wrangler deploy<br/>serves out/]
-    D --> E[ecostoneengineers.com]
-```
-
-Pushes to `main` are built and deployed automatically by Cloudflare. `wrangler.jsonc` serves the `out/` folder as static assets. The domain is registered at Porkbun and its DNS is managed on Cloudflare.
+Pushes to `main` are built and deployed automatically by Cloudflare (`npm run build`, then `npx wrangler deploy`). See `wrangler.jsonc` for config.
 
 ## License
 
