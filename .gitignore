@@ -43,3 +43,8 @@ next-env.d.ts
 # cloudflare
 .wrangler/
 .dev.vars*
+
+# local editor/assistant notes
+AGENTS.md
+CLAUDE.md
+.claude/
